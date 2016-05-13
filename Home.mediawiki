@@ -1,0 +1,3 @@
+Welcome to the MNL-WIKI wiki!
+
+[test] [[123]]
